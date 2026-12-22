@@ -1,0 +1,26 @@
+# Python / Blender caches
+**/__pycache__/
+*.py[cod]
+*.blend1
+*.blend2
+
+# Native C build artifacts (keep compiled blender_addon/blenjoy/bin/blenjoy_bt.dll)
+native/build/
+*.obj
+*.exp
+*.pdb
+*.ilk
+
+# Android / Gradle build outputs & machine-local SDK path
+android_app/.gradle/
+android_app/build/
+android_app/app/build/
+android_app/local.properties
+android_app/.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Intermediate scene scratch
+scenes/
+dist/_stage_addon/

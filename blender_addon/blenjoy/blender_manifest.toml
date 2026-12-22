@@ -1,0 +1,22 @@
+schema_version = "1.0.0"
+
+id = "blenjoy"
+version = "1.0.0"
+name = "BlenJoy - PS5 手机蓝牙手柄与逻辑节点"
+tagline = "手机蓝牙模拟 PS5 手柄与 6 轴陀螺仪，可视化逻辑节点遥控任意物体"
+maintainer = "BlenJoy Team"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+platforms = ["windows-x64"]
+
+[permissions]
+network = "运行原生 C DLL 本地蓝牙 RFCOMM 与 TCP 服务接收手机手柄信号"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.pyc",
+  "/.git/",
+]
